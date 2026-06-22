@@ -5,6 +5,10 @@ A **pack-opening platform** that combines real-time reward mechanics, crypto pay
 > **This repository contains the frontend only.**  
 > It is published publicly so potential builders, clients, and collaborators can review the UI, product flows, and implementation quality. The **full codebase**—including the backend API, admin dashboard, payment webhooks, and database layer—is available on request. See [Contact & Collaboration](#contact--collaboration) below.
 
+
+https://github.com/user-attachments/assets/0c5b220c-3641-4127-af8d-99fccab0bc73
+
+
 ---
 
 ## What's in This Repo
