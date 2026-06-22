@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@plugin './hero.ts';
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #0A0D12;
+  --foreground: #ffffff;
+  --background-base: #0A0D12;
+  --background-elevated:#10151D;
+  --background-sunken:#06080B;
+  --surface-primary:#111821;
+  --surface-secondary:#1A2330;
+  --surface-tertiary:#242F40;
+  --surface-overlay:#000000a1;
+  --ancient-blue: #3C8DFF;
+  --ancient-cyan: #0BA4FF;
+  --ancient-purple: #7A4FFF;
+  --ancient-gold: #F5C542;
+  --success-blue: #28C76F;
+  --success-muted: #1F9E59;
+  --warning-base: #FF9F43;
+  --warning-muted: #D97F34;
+  --error-base: #EA5455;
+  --error-muted: #C74444;
+  --button-primary: #003E82;
+  --button-hover: #003671;
+  --button-disabled-bg: #001E3F;
+  --text-muted: #555F71;
+  --tab-active-bg: rgba(63, 71, 84, 0.12);
+  --tab-active-bg-alt: rgba(63, 71, 84, 0.24);
+  --border-subtle: rgba(63, 71, 84, 0.12);
+  --divider-color: rgba(63, 71, 84, 0.24);
+  --link-blue: #4F95D8;
+  --checkbox-checked-border: #002A58;
+  --highlight:rgba(63,71,84,0.12);
+  --primary-400: #4F95D8;
+  --pack-gold: #ffbc02;
+  --pack-red: #ff0a0a;
+  --pack-pink: #ff23ff;
+  --pack-purple: #8847FF;
+  --pack-blue: #3f3cff;
+  --pack-common: #555F71;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-background-base: var(--background-base);
+  --color-background-elevated: var(--background-elevated);
+  --color-background-sunken: var(--background-sunken);
+  --color-surface-primary: var(--surface-primary);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-surface-tertiary: var(--surface-tertiary);
+  --color-surface-overlay: var(--surface-overlay);
+  --color-ancient-blue: var(--ancient-blue);
+  --color-ancient-cyan: var(--ancient-cyan);
+  --color-ancient-purple: var(--ancient-purple);
+  --color-ancient-gold: var(--ancient-gold);
+  --color-success-blue: var(--success-blue);
+  --color-success-muted: var(--success-muted);
+  --color-warning-base: var(--warning-base);
+  --color-warning-muted: var(--warning-muted);
+  --color-error-base: var(--error-base);
+  --color-error-muted: var(--error-muted);
+  --color-button-primary: var(--button-primary);
+  --color-button-hover: var(--button-hover);
+  --color-button-disabled-bg: var(--button-disabled-bg);
+  --color-text-muted: var(--text-muted);
+  --color-tab-active-bg: var(--tab-active-bg);
+  --color-tab-active-bg-alt: var(--tab-active-bg-alt);
+  --color-border-subtle: var(--border-subtle);
+  --color-divider: var(--divider-color);
+  --color-link-blue: var(--link-blue);
+  --color-checkbox-checked-border: var(--checkbox-checked-border);
+  --color-primary-400: var(--primary-400);
+  --color-highlight: var(--highlight);
+  --color-pack-gold: var(--pack-gold);
+  --color-pack-red: var(--pack-red);
+  --color-pack-pink: var(--pack-pink);
+  --color-pack-purple: var(--pack-purple);
+  --color-pack-blue: var(--pack-blue);
+  --color-pack-common: var(--pack-common);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-archivo: var(--font-archivo);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
